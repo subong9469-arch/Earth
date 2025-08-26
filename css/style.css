@@ -1,0 +1,665 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+
+}
+
+body {
+  overflow-x: hidden;
+}
+
+@font-face {
+  font-family: 'iceHimchan';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/iceHimchan-Rg.woff2') format('woff2');
+
+}
+
+@font-face {
+  font-family: 'BianLightLasik';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2402@1.0/BianLightLasik.woff2') format('woff2');
+
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Pretendard-Regular';
+  src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hanna";
+  src: url("../font/BMHANNAPro.ttf");
+}
+
+nav {
+  position: fixed;
+  background: none;
+  display: flex;
+  font-family: 'pretendard';
+  font-weight: 600;
+  font-size: 1.875rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  padding-left: 10rem;
+  color: white;
+  padding-top: 3rem;
+  z-index: 10;
+  border-bottom: 1px solid white;
+  padding-bottom: 1rem;
+  white-space: nowrap;
+}
+
+.navlogo {
+  margin-right: 10rem;
+}
+
+.aaaaa.scroll {
+
+  zoom: 0.8;
+  margin-top: 10;
+  background-color: #FFDC7C;
+  padding-bottom: 2rem;
+  margin-left: 0;
+  padding-left: 10rem;
+  border: none;
+  padding-top: 2rem;
+}
+
+
+.aaaaa li:hover {
+  color: #0a85a7;
+
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  flex-direction: row;
+  justify-content: flex-end;
+  margin-left: 10rem;
+  margin-right: 30.375rem;
+  gap: 7.4rem;
+  cursor: pointer;
+
+
+}
+
+.section01 {
+  background: url(../images/메인배경.jpg)no-repeat;
+  background-size: 100%;
+  background-size: cover;
+  height: 74rem;
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  top: 30.5%;
+  transform: translateX(-50%);
+}
+
+.mainwrap p {
+  position: absolute;
+  left: 50%;
+  bottom: 3%;
+  transform: translateX(-50%);
+  font-family: "iceHimchan";
+  font-size: 3.6rem;
+  color: #082C2F;
+  letter-spacing: -.1rem;
+  background: url(../images/작은행동\ 배경.png) no-repeat center;
+
+}
+
+.cha {
+  position: absolute;
+  width: 16.04rem;
+  /* 256.57px */
+  height: 12.34rem;
+  /* 197.46px */
+  left: 22.25rem;
+  /* 356px */
+  top: 12.25rem;
+  /* 196px */
+  animation: cha .8s;
+}
+
+.animate__delay-08s {
+  animation-delay: 0.7s;
+}
+
+.animate__delay-04s {
+  animation-delay: 0.6s
+}
+
+.animate__delay-02s {
+  animation-delay: 0.5s
+}
+
+.sh {
+  position: absolute;
+  width: 11.4rem;
+  /* 182.43px */
+  height: 7.79rem;
+  /* 124.61px */
+  left: 7.9rem;
+  /* 126.32px */
+  top: 22.94rem;
+  /* 367.06px */
+}
+
+.ha {
+  position: absolute;
+  width: 17.56rem;
+  /* 280.88px */
+  height: 11.66rem;
+  /* 186.55px */
+  left: 7.0rem;
+  /* 112.07px */
+  top: 42.92rem;
+  /* 686.68px */
+}
+
+.gi {
+  position: absolute;
+  width: 19.43rem;
+  /* 310.87px */
+  height: 9.04rem;
+  /* 144.67px */
+  left: 78.78rem;
+  /* 1260.54px */
+  top: 11.92rem;
+  /* 190.66px */
+}
+
+.il {
+  position: absolute;
+  width: 20.65rem;
+  /* 330.35px */
+  height: 12.19rem;
+  /* 195px */
+  left: 94.8rem;
+  /* 1516.77px */
+  top: 22.75rem;
+  /* 363.99px */
+}
+
+.ham {
+  position: absolute;
+  width: 16.59rem;
+  /* 265.41px */
+  height: 11.33rem;
+  /* 181.35px */
+  left: 95.81rem;
+  /* 1532.89px */
+  top: 48.23rem;
+  /* 771.72px */
+}
+
+.hang {
+  position: absolute;
+  width: 10.94rem;
+  /* 175.01px */
+  height: 8.63rem;
+  /* 138.04px */
+  left: 29.61rem;
+  /* 473.82px */
+  top: 58.6rem;
+  /* 937.63px */
+}
+
+.jel {
+  position: absolute;
+  width: 13.75rem;
+  /* 219.98px */
+  height: 7.98rem;
+  /* 127.74px */
+  left: 53.13rem;
+  /* 850.02px */
+  top: 60.62rem;
+  /* 969.96px */
+}
+
+.seop {
+  position: absolute;
+  width: 11.03rem;
+  /* 176.51px */
+  height: 9.17rem;
+  /* 146.73px */
+  left: 82.75rem;
+  /* 1324.06px */
+  top: 59.46rem;
+  /* 951.4px */
+}
+
+.section02 {
+  background: url(../images/두번째\ 배경.jpg) no-repeat;
+  padding-bottom: 1.01rem;
+}
+
+.bcc02 {
+  text-align: center;
+  padding-top: 5%;
+}
+
+.main02text {
+  position: absolute;
+  margin: 5%;
+  margin-left: 31%;
+  margin-top: 11%;
+}
+
+.taza h1 {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid white;
+
+  animation:
+    typing 3s steps(30, end) 1s forwards,
+ blink 0.8s step-end 1s 3;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+
+}
+
+.taza02 {
+  overflow: hidden;
+  white-space: nowrap;
+  display: block; /* block으로 변경 */
+  width: 0;
+  border-right: 2px solid white;
+  text-align: left;
+
+  animation: typinga 2s steps(30, end) 4s forwards, blink 0.8s step-end infinite;
+}
+
+@keyframes typinga {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 52ch; /* 고정된 문자 수로 변경 (글자 수에 맞춰 수정) */
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    border-color: transparent;
+  }
+  50% {
+    border-color: white;
+  }
+}
+.maintext0201 .taza h1 {
+  font-family: 'Hanna';
+  color: white;
+  font-size: 3.7rem;
+  text-align: right;
+  line-height: 1.6;
+  font-weight: 200;
+  letter-spacing: -0.05em;
+  margin: 0;
+
+}
+
+.maintext0201 .taza02 h1 {
+  font-family: 'Hanna';
+  color: white;
+  font-size: 3.7rem;
+  text-align: right;
+  line-height: 1.6;
+  font-weight: 200;
+  letter-spacing: -0.05em;
+  padding-left: 90px;
+  padding-right: 50px
+}
+
+.maintext0202 {
+  margin-top: 8%;
+  margin-left: 13%;
+  width: 100%;
+  color: white;
+}
+
+.maintext0202 h2 {
+  font-family: 'pretendard';
+  font-size: 2.1rem;
+
+
+}
+
+.seakeyword {
+  display: flex;
+  gap: 0rem;
+  width: 100%;
+  margin: 1.2rem 0;
+}
+
+.seakeyword p {
+  font-family: 'iceHimchan';
+  font-size: 1.8rem;
+  width: 100%;
+}
+
+.aa {
+  background: url(../images/해양쓰레기.png) no-repeat;
+  width: 100%;
+  padding-top: 3.5%;
+  padding-bottom: 4%;
+  padding-left: 5%;
+}
+
+.ab {
+  background: url(../images/바다쓰레기.png) no-repeat;
+  width: 100%;
+  padding-top: 3.5%;
+  padding-bottom: 4%;
+  padding-left: 5%;
+
+}
+
+.ac {
+  background: url(../images/지구온난화\ 기후.png) no-repeat;
+  width: 100%;
+  padding-top: 3.5%;
+  padding-bottom: 4%;
+  padding-left: 5%;
+  padding-right: 10%;
+  white-space: nowrap;
+}
+
+.ad {
+  background: url(../images/온도.png) no-repeat;
+  width: 100%;
+  padding-top: 3.5%;
+  padding-bottom: 4%;
+  padding-left: 5%;
+  padding-right: 3%;
+
+}
+
+.bi {
+  /* Group 17 */
+  position: absolute;
+  left: 200.33px;
+  top: 1446px;
+
+}
+
+.animate__delay-10s {
+  animation-delay: 1s !important;
+}
+
+.animate__delay-2s {
+  animation-delay: 0.5s !important;
+
+}
+
+.na {
+  /* Group 1 */
+
+  position: absolute;
+
+  left: 224px;
+  top: 1957px;
+
+}
+
+.ta {
+
+  position: absolute;
+
+  left: 1556px;
+  top: 1317px;
+
+}
+
+.gi01 {
+
+  position: absolute;
+
+  left: 1533px;
+  top: 1841px;
+}
+
+.main03 {
+  margin: 15% 3.5%;
+  position: relative;
+}
+
+.pictures {
+  display: flex;
+  content: '';
+  justify-content: center;
+  gap: 1.5rem;
+
+}
+
+.main03 h1 {
+  font-family: 'Bnviit Lasik';
+  font-size: 4.2rem;
+  margin-bottom: 4%;
+
+}
+
+.our {
+  background: url(../images/파랑색말.png) no-repeat;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: 2rem 0;
+
+  color: white;
+
+}
+
+.our p {
+  margin-top: 1rem;
+  margin-left: 3.5rem;
+  font-family: 'iceHimchan';
+  font-size: 1.7rem;
+
+}
+
+.haeyang {
+  background: url(../images/초록색말.png) no-repeat;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: 3rem 56%;
+  color: white;
+}
+
+.haeyang p {
+  margin-top: 1.2rem;
+  margin-left: 1.5rem;
+  font-family: 'iceHimchan';
+  font-size: 1.7rem;
+
+}
+
+.flo {
+  background: url(../images/핑크색말.png) no-repeat;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: -3rem 77.5%;
+  color: white;
+}
+
+.flo p {
+  margin-top: 0.6rem;
+  margin-left: 3rem;
+  font-family: 'iceHimchan';
+  font-size: 1.7rem;
+
+}
+
+.section03 {
+  background: url(../images/세번째\ 배경.jpg)no-repeat;
+  width: 100%;
+  height: 100%;
+}
+
+.section03main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  gap: 5rem;
+}
+
+.section03text h3 {
+  font-family: 'Bnviit Lasik';
+  position: absolute;
+  right: 35%;
+  font-size: 2.9rem;
+  bottom: 23rem;
+
+}
+
+.section03text p {
+  font-family: 'pretendard';
+  font-size: 2rem;
+  font-weight: 500;
+  margin-top: 4.4rem;
+  line-height: 1.5;
+}
+
+.section04 h3 {
+  background: url(../images/Rectangle\ 78.png) no-repeat center;
+  padding: 10rem 0;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  font-family: 'Bnviit Lasik';
+  font-size: 2.8rem;
+  color: #42B59A;
+}
+
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  border: 1rem solid white;
+  box-shadow: 0 0 2rem rgb(175, 175, 175);
+}
+
+.swiper {
+  width: 34rem;
+  height: 48rem;
+
+}
+
+.swiper.img {
+  width: 100%;
+  height: 100%;
+
+}
+
+.lucky {
+
+  position: absolute;
+
+  left: -75px;
+  top: 4693px;
+
+
+}
+
+.green {
+
+
+  position: absolute;
+
+  left: 1230px;
+  top: 4772px;
+}
+
+.blue {
+
+  position: absolute;
+  left: 184px;
+  top: 5304px;
+  z-index: -5;
+}
+
+.together {
+  /* Group 39 */
+
+  position: absolute;
+  left: 1198px;
+  top: 5581px;
+  z-index: -5;
+}
+
+footer {
+  margin-top: 14rem;
+  width: 100%;
+  height: 20rem;
+  background-color: #F4F4F4;
+  border-top: 0.1rem solid #7C7C7C;
+
+}
+
+.footerwrap {
+  display: flex;
+  margin: 7rem 15rem;
+  gap: 15rem;
+  font-family: 'pretendard';
+
+}
+
+.footer02 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer02 h3 {
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.footerwrap p {
+  font-weight: 300;
+  font-size: 1.2rem;
+}
+
+.footer03 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
